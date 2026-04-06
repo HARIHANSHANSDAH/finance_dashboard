@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/finance-dashboard/static/css/main.e47b1764.css",
+    "main.js": "/finance-dashboard/static/js/main.2a5a39f5.js",
+    "static/js/453.a8a588d2.chunk.js": "/finance-dashboard/static/js/453.a8a588d2.chunk.js",
+    "index.html": "/finance-dashboard/index.html",
+    "main.e47b1764.css.map": "/finance-dashboard/static/css/main.e47b1764.css.map",
+    "main.2a5a39f5.js.map": "/finance-dashboard/static/js/main.2a5a39f5.js.map",
+    "453.a8a588d2.chunk.js.map": "/finance-dashboard/static/js/453.a8a588d2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e47b1764.css",
+    "static/js/main.2a5a39f5.js"
+  ]
+}
