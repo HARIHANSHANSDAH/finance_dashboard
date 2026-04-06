@@ -1,0 +1,241 @@
+@media print {
+   body * {
+        visibility: hidden;
+    }
+
+    .transactions-wrapper,
+    .transactions-wrapper * {
+        visibility: visible;
+    }
+
+    .transactions-wrapper {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        box-shadow: none;
+    }
+
+    /* hide buttons when printing */
+    .filters,
+    .table-footer {
+        display: none;
+    }
+}
+
+.transaction-page {
+    display: flex;
+    flex-direction: row;
+
+}
+.sidebar{
+    width: 30%;
+    height: 100%;
+    padding: 20px;
+    left: 0;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.transaction-content{
+    display:flex;
+    flex-direction: column;
+    padding-left:20px;
+}
+
+.transaction-content samp{
+    font-size: 24px;
+    font-weight: 700;
+    color: #0d2b2b;
+}
+.box {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.box-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.box-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #555;
+    letter-spacing: 1px;
+}
+
+.box-amount {
+    font-size: 28px;
+    font-weight: auto;
+    color: #0d2b2b;
+}
+
+.box-amount.expense {
+    color: #e23131;
+}
+
+.box-footer {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.box-footer.positive { color: #2e7d32; }
+.box-footer.negative { color: #e23131; }
+
+.box-icon {
+    z-index: 3;
+    width: 48px;
+    height: 48px;
+    opacity: 0.2;
+}
+
+.card-h {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.card-h img {
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+}
+
+.card-h samp {
+    display: block;
+    font-size: 20px;
+    color: #000000;
+
+}
+
+.transactions-wrapper {
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    margin: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filters {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-icons {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.filter-btn {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.icon-btn {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.transaction-table th {
+    text-align: left;
+    font-size: 12px;
+    color: #888;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    letter-spacing: 1px;
+}
+
+.transaction-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #333;
+    vertical-align: middle;
+}
+
+.transaction-table td p {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #888;
+}
+
+.category-badge {
+    background: #f0f0f0;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.type-income { color: #2e7d32; font-size: 13px; }
+.type-expense { color: #e23131; font-size: 13px; }
+
+.amount-income { color: #2e7d32; font-weight: 700; }
+.amount-expense { color: #333; font-weight: 700; }
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #888;
+}
+
+.pagination button {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 5px;
+}
+.filter-icons img.print {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}

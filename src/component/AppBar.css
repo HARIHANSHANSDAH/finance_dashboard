@@ -1,0 +1,44 @@
+.AppBar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mode {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 40px rgba(255, 255, 255, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    width: 100%;
+    color: black;
+}
+.title img{
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+.bottom {
+    position: fixed;
+    z-index: 10;
+    bottom: 20px;
+    right: 20px;
+}

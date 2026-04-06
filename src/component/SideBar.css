@@ -1,0 +1,55 @@
+.sidebar{
+    width: 30%;
+    height: 100%;
+    padding: 20px;
+    
+}
+
+.card {
+    display: flex;
+    flex-direction: row;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    width: 250px;
+}
+
+.card img {
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+}
+
+.card samp {
+    display: block;
+    font-size: 20px;
+    color: #000000;
+
+}
+
+.card-t {
+    display: flex;
+    flex-direction: row;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    width: 250px;
+    cursor: pointer;
+}
+
+.card-t img {
+    width: 40px;
+    height: 40px;
+    margin-right: 20px;
+}
+
+.card-t samp {
+    display: block;
+    font-size: 20px;
+    color: #000000;
+
+}
